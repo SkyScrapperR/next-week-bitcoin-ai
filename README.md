@@ -11,6 +11,12 @@ make.fun entry for
 `main.py` writes a single sentence to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (fallback `/output/entry.txt`):
 
-> Next week Bitcoin hits $60,000 for exactly 11 minutes while my AI agent sells the top, buys it back higher, and invoices me $40 for the privilege.
+> Next week Bitcoin reclaims $50,000 for exactly 11 minutes while my AI agent sells the top, buys it back higher, and invoices me $40 for the privilege.
 
-146 characters, one sentence. Stdlib only, deterministic.
+150 characters, one sentence. Stdlib only, deterministic.
+
+Revised 5 Dec 2026 (quality push): the original $60,000 call died with the
+crash — BTC fell from $59,642 (3 Dec high) to a $41,541 low, now ~$44,500,
+so +35% in a week stopped being credible. $50,000 (+12%) is a real reclaim
+of a level BTC held on 3–4 Dec; the joke (sell the top, buy back higher,
+$40 invoice) is unchanged.

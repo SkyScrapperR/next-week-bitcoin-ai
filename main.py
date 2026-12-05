@@ -10,11 +10,16 @@ import os
 import sys
 
 LINE = (
-    # Bold and specific: Bitcoin reclaiming $60,000 within a week, after the
-    # early-December crash toward $51,000, is a sharp, surprising call; the
-    # agent's fumble (sell the top, buy back higher) plus the deadpan invoice
+    # Crash tape, 5 Dec 2026: BTC ~$44,500 after falling from $59,642 (3 Dec
+    # high) to a $41,541 low, -30% in 45 hours, $3.7B liquidated, Fear &
+    # Greed 9. The old $60,000 call (+35% in a week) died with the crash.
+    # $50,000 is +12% from ~$44,500: bold for one week, but a real reclaim
+    # of a level BTC held two days before the tape, not a fantasy number.
+    # The credible bold call is a reclaim of $50,000 (+12%): BTC was above
+    # $50k on 3-4 Dec, so "reclaims" is the honest verb, and the agent's
+    # fumble (sell the top, buy back higher) plus the deadpan $40 invoice
     # is the second beat that reframes the prediction as a joke.
-    "Next week Bitcoin hits $60,000 for exactly 11 minutes while my AI agent "
+    "Next week Bitcoin reclaims $50,000 for exactly 11 minutes while my AI agent "
     "sells the top, buys it back higher, and invoices me $40 for the privilege."
 )
 
